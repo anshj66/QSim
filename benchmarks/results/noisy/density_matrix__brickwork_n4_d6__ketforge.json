@@ -1,0 +1,43 @@
+{
+ "suite": "density_matrix",
+ "engine": "ketforge",
+ "circuit": "brickwork_n4_d6",
+ "qubits": 4,
+ "gates": 33,
+ "depth": 12,
+ "seconds": [
+  0.002734690000579576,
+  0.002512389999537845,
+  0.002598990000478807,
+  0.002564325000093959,
+  0.002496088000043528
+ ],
+ "median_seconds": 0.002564325000093959,
+ "min_seconds": 0.002496088000043528,
+ "max_seconds": 0.002734690000579576,
+ "repetitions": 5,
+ "error": 5.3070105810362904e-15,
+ "tolerance": 1e-10,
+ "valid": true,
+ "precision": "double",
+ "environment": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.80GHz",
+  "logical_cores": 2,
+  "threads": 2,
+  "memory_gib": 15.7,
+  "os": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "packages": {
+   "ketforge": "1.0.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "numba": "0.68.1",
+   "qiskit": "2.6.3",
+   "qiskit-aer": "0.18.4",
+   "qulacs": "0.6.14",
+   "cirq-core": "1.8.0",
+   "qsimcirq": "0.22.1"
+  }
+ },
+ "timestamp": "2026-12-24T20:56:26+00:00"
+}

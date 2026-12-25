@@ -1,0 +1,55 @@
+{
+ "engine": "ketforge_numpy",
+ "package": "ketforge",
+ "precision": "double",
+ "circuit": {
+  "name": "ghz_n12",
+  "spec": {
+   "family": "ghz",
+   "num_qubits": 12
+  },
+  "qubits": 12,
+  "gates": 12,
+  "multi_qubit_gates": 11,
+  "depth": 12
+ },
+ "warmups": 1,
+ "repetitions": 5,
+ "seconds": [
+  0.0003108759997303423,
+  0.00028864800015071523,
+  0.00033020000000760774,
+  0.0002682550002646167,
+  0.0002577099999143684
+ ],
+ "median_seconds": 0.00028864800015071523,
+ "min_seconds": 0.0002577099999143684,
+ "max_seconds": 0.00033020000000760774,
+ "construction_seconds": 5.578000127570704e-06,
+ "engine_reported_median_seconds": null,
+ "peak_memory_bytes_above_baseline": 0,
+ "error_vs_reference": 1.1102230246251565e-16,
+ "reference_engine": "aer",
+ "valid": true,
+ "environment": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.80GHz",
+  "logical_cores": 2,
+  "threads": 2,
+  "memory_gib": 15.7,
+  "os": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "packages": {
+   "ketforge": "1.0.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "numba": "0.68.1",
+   "qiskit": "2.6.3",
+   "qiskit-aer": "0.18.4",
+   "qulacs": "0.6.14",
+   "cirq-core": "1.8.0",
+   "qsimcirq": "0.22.1"
+  }
+ },
+ "timestamp": "2026-12-24T20:33:20+00:00",
+ "tolerance": 1e-10
+}

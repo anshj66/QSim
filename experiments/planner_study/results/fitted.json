@@ -1,0 +1,18 @@
+{
+ "corrections": {
+  "density_matrix": 1.1324139153431547,
+  "trajectories": 1.185635086975843,
+  "mps": 1.9816756333351762
+ },
+ "spread_factor": {
+  "density_matrix": 1.1872311580101922,
+  "trajectories": 1.1819475541242206,
+  "mps": 1.1631841790964506
+ },
+ "threshold": 8,
+ "two_thresholds": [
+  8,
+  15
+ ],
+ "training_cases": 36
+}

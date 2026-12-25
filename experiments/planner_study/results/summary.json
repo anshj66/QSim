@@ -1,0 +1,801 @@
+{
+ "cases": 100,
+ "fastest_method_counts": {
+  "density_matrix": 32,
+  "trajectories": 64,
+  "mps": 4
+ },
+ "primary_successes": 96,
+ "primary_share": 0.96,
+ "primary_interval": [
+  0.9016278276739262,
+  0.9843369494481519
+ ],
+ "selection_successes": 96,
+ "accuracy_successes": 100,
+ "accuracy_interval": [
+  0.963005192523998,
+  0.9999999999999998
+ ],
+ "sampled_accuracy": [
+  72,
+  72
+ ],
+ "calculated_success_probability": {
+  "planner": 0.990594121067039,
+  "no_pilot": 0.9997248797898288,
+  "no_entanglement": 0.990594121067039,
+  "fixed_split": 0.9912291506287061
+ },
+ "oracle_total_seconds": 24.817014705340625,
+ "policies": {
+  "planner (end to end)": {
+   "solved": 100,
+   "selection": 0.96,
+   "within_1.25x": 0.3,
+   "within_2x": 0.67,
+   "geomean_slowdown": 1.704284664692328,
+   "geomean_interval": [
+    1.5675669867655815,
+    1.8576311187876249
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.6018527996982033,
+   "worst_slowdown": 7.2444566243267525,
+   "total_seconds": 31.56313511499866
+  },
+  "always density matrix": {
+   "solved": 90,
+   "selection": 0.32,
+   "within_1.25x": 0.4,
+   "within_2x": 0.53,
+   "geomean_slowdown": 2.355695765584551,
+   "geomean_interval": [
+    1.893732488221773,
+    2.9552893490622676
+   ],
+   "peak_memory_bytes": 4294967296,
+   "median_slowdown": 1.461857652563024,
+   "worst_slowdown": 92.77495581937372,
+   "total_seconds": 74.97764808899501
+  },
+  "always trajectories": {
+   "solved": 100,
+   "selection": 0.64,
+   "within_1.25x": 0.44,
+   "within_2x": 0.63,
+   "geomean_slowdown": 2.496036923865792,
+   "geomean_interval": [
+    1.9908681204323135,
+    3.2476086399191915
+   ],
+   "peak_memory_bytes": 8388608,
+   "median_slowdown": 1.45110428980396,
+   "worst_slowdown": 234.10453317214194,
+   "total_seconds": 101.358604406938
+  },
+  "threshold (n <= 8)": {
+   "solved": 100,
+   "selection": 0.63,
+   "within_1.25x": 0.57,
+   "within_2x": 0.79,
+   "geomean_slowdown": 1.5058024847502591,
+   "geomean_interval": [
+    1.3288336617835481,
+    1.7303352876265732
+   ],
+   "peak_memory_bytes": 8388608,
+   "median_slowdown": 1.1070182801449273,
+   "worst_slowdown": 51.49578013493307,
+   "total_seconds": 93.24033581256101
+  },
+  "two thresholds (8, 15)": {
+   "solved": 100,
+   "selection": 0.67,
+   "within_1.25x": 0.6,
+   "within_2x": 0.83,
+   "geomean_slowdown": 1.4012805400885726,
+   "geomean_interval": [
+    1.2581017606272924,
+    1.5910391531658596
+   ],
+   "peak_memory_bytes": 1048576,
+   "median_slowdown": 1.0675427022375745,
+   "worst_slowdown": 51.49578013493307,
+   "total_seconds": 39.11607887491868
+  },
+  "Aer automatic": {
+   "solved": 100,
+   "selection": 0.73,
+   "within_1.25x": 0.64,
+   "within_2x": 0.87,
+   "geomean_slowdown": 1.3098503730011428,
+   "geomean_interval": [
+    1.2070604416165172,
+    1.437857043159946
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.0123802251235445,
+   "worst_slowdown": 10.083617202854446,
+   "total_seconds": 82.40029074203561
+  },
+  "planner (composed)": {
+   "solved": 100,
+   "selection": 0.96,
+   "within_1.25x": 0.32,
+   "within_2x": 0.76,
+   "geomean_slowdown": 1.5863236888983292,
+   "geomean_interval": [
+    1.4759908615936501,
+    1.7117148803710667
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.5280642610340505,
+   "worst_slowdown": 6.528958020780408,
+   "total_seconds": 28.433579275455045
+  },
+  "no pilot": {
+   "solved": 100,
+   "selection": 0.56,
+   "within_1.25x": 0.19,
+   "within_2x": 0.47,
+   "geomean_slowdown": 3.2635650802475813,
+   "geomean_interval": [
+    2.6568967616280132,
+    4.028304238782094
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 2.2543124416893594,
+   "worst_slowdown": 65.30985425656216,
+   "total_seconds": 240.0673312136185
+  },
+  "no entanglement features": {
+   "solved": 100,
+   "selection": 0.92,
+   "within_1.25x": 0.27,
+   "within_2x": 0.65,
+   "geomean_slowdown": 1.796896131803794,
+   "geomean_interval": [
+    1.6387585729432974,
+    1.9773199761866616
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.6886077412104936,
+   "worst_slowdown": 10.083617202854446,
+   "total_seconds": 82.62006315576167
+  },
+  "fixed error split": {
+   "solved": 100,
+   "selection": 0.96,
+   "within_1.25x": 0.34,
+   "within_2x": 0.74,
+   "geomean_slowdown": 1.6108379042918441,
+   "geomean_interval": [
+    1.4907832713023712,
+    1.7386227759722868
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.555965937330773,
+   "worst_slowdown": 6.420543234885599,
+   "total_seconds": 39.64842352847094
+  }
+ },
+ "comparisons": {
+  "planner (end to end)": {
+   "cases": 100,
+   "time_ratio_vs_planner": 1.0,
+   "interval": [
+    1.0,
+    1.0
+   ]
+  },
+  "always density matrix": {
+   "cases": 90,
+   "time_ratio_vs_planner": 1.3230087696256083,
+   "interval": [
+    1.030056348154132,
+    1.7395438610407752
+   ]
+  },
+  "always trajectories": {
+   "cases": 100,
+   "time_ratio_vs_planner": 1.4645657357460284,
+   "interval": [
+    1.1574147148499199,
+    1.8741438961027146
+   ]
+  },
+  "threshold (n <= 8)": {
+   "cases": 100,
+   "time_ratio_vs_planner": 0.8835393029967208,
+   "interval": [
+    0.7626610107032445,
+    1.0438853138579947
+   ]
+  },
+  "two thresholds (8, 15)": {
+   "cases": 100,
+   "time_ratio_vs_planner": 0.8222103790046974,
+   "interval": [
+    0.7224386557675085,
+    0.9481920638669181
+   ]
+  },
+  "Aer automatic": {
+   "cases": 100,
+   "time_ratio_vs_planner": 0.7685631397954334,
+   "interval": [
+    0.6939140507422528,
+    0.8608230843314563
+   ]
+  },
+  "planner (composed)": {
+   "cases": 100,
+   "time_ratio_vs_planner": 0.9307856379642457,
+   "interval": [
+    0.906085597134024,
+    0.9560624564160017
+   ]
+  },
+  "no pilot": {
+   "cases": 100,
+   "time_ratio_vs_planner": 1.9149178232127955,
+   "interval": [
+    1.5198790860030031,
+    2.4280866026768657
+   ]
+  },
+  "no entanglement features": {
+   "cases": 100,
+   "time_ratio_vs_planner": 1.0543403746041362,
+   "interval": [
+    0.9839277316536068,
+    1.144205262298772
+   ]
+  },
+  "fixed error split": {
+   "cases": 100,
+   "time_ratio_vs_planner": 0.9451695116805187,
+   "interval": [
+    0.9065985332846365,
+    0.9928040409846792
+   ]
+  }
+ },
+ "policies_with_free_knowledge": {
+  "planner (end to end)": {
+   "solved": 100,
+   "selection": 0.96,
+   "within_1.25x": 0.3,
+   "within_2x": 0.67,
+   "geomean_slowdown": 1.704284664692328,
+   "geomean_interval": [
+    1.5675669867655815,
+    1.8576311187876249
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.6018527996982033,
+   "worst_slowdown": 7.2444566243267525,
+   "total_seconds": 31.56313511499866
+  },
+  "always density matrix": {
+   "solved": 90,
+   "selection": 0.32,
+   "within_1.25x": 0.4,
+   "within_2x": 0.53,
+   "geomean_slowdown": 2.355695765584551,
+   "geomean_interval": [
+    1.893732488221773,
+    2.9552893490622676
+   ],
+   "peak_memory_bytes": 4294967296,
+   "median_slowdown": 1.461857652563024,
+   "worst_slowdown": 92.77495581937372,
+   "total_seconds": 74.97764808899501
+  },
+  "always trajectories": {
+   "solved": 100,
+   "selection": 0.64,
+   "within_1.25x": 0.68,
+   "within_2x": 0.71,
+   "geomean_slowdown": 2.098997803081664,
+   "geomean_interval": [
+    1.646346382633025,
+    2.7633005018148826
+   ],
+   "peak_memory_bytes": 8388608,
+   "median_slowdown": 1.0,
+   "worst_slowdown": 234.07201962131103,
+   "total_seconds": 95.89442834541406
+  },
+  "threshold (n <= 8)": {
+   "solved": 100,
+   "selection": 0.63,
+   "within_1.25x": 0.71,
+   "within_2x": 0.83,
+   "geomean_slowdown": 1.3669240897707553,
+   "geomean_interval": [
+    1.2071632038546356,
+    1.5759496247303006
+   ],
+   "peak_memory_bytes": 8388608,
+   "median_slowdown": 1.0,
+   "worst_slowdown": 51.455690622792396,
+   "total_seconds": 87.85984746840695
+  },
+  "two thresholds (8, 15)": {
+   "solved": 100,
+   "selection": 0.67,
+   "within_1.25x": 0.75,
+   "within_2x": 0.87,
+   "geomean_slowdown": 1.2720420813302915,
+   "geomean_interval": [
+    1.1503702012566257,
+    1.4337959029899434
+   ],
+   "peak_memory_bytes": 1048576,
+   "median_slowdown": 1.0,
+   "worst_slowdown": 51.455690622792396,
+   "total_seconds": 36.22050710365777
+  },
+  "Aer automatic": {
+   "solved": 100,
+   "selection": 0.73,
+   "within_1.25x": 0.8,
+   "within_2x": 0.91,
+   "geomean_slowdown": 1.1773227095798375,
+   "geomean_interval": [
+    1.094878445177906,
+    1.278471966369852
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.0,
+   "worst_slowdown": 9.58972574802076,
+   "total_seconds": 77.02271720340578
+  },
+  "planner (composed)": {
+   "solved": 100,
+   "selection": 0.96,
+   "within_1.25x": 0.32,
+   "within_2x": 0.76,
+   "geomean_slowdown": 1.5863236888983292,
+   "geomean_interval": [
+    1.4759908615936501,
+    1.7117148803710667
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.5280642610340505,
+   "worst_slowdown": 6.528958020780408,
+   "total_seconds": 28.433579275455045
+  },
+  "no pilot": {
+   "solved": 100,
+   "selection": 0.56,
+   "within_1.25x": 0.19,
+   "within_2x": 0.47,
+   "geomean_slowdown": 3.2635650802475813,
+   "geomean_interval": [
+    2.6568967616280132,
+    4.028304238782094
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 2.2543124416893594,
+   "worst_slowdown": 65.30985425656216,
+   "total_seconds": 240.0673312136185
+  },
+  "no entanglement features": {
+   "solved": 100,
+   "selection": 0.92,
+   "within_1.25x": 0.27,
+   "within_2x": 0.65,
+   "geomean_slowdown": 1.796896131803794,
+   "geomean_interval": [
+    1.6387585729432974,
+    1.9773199761866616
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.6886077412104936,
+   "worst_slowdown": 10.083617202854446,
+   "total_seconds": 82.62006315576167
+  },
+  "fixed error split": {
+   "solved": 100,
+   "selection": 0.96,
+   "within_1.25x": 0.34,
+   "within_2x": 0.74,
+   "geomean_slowdown": 1.6108379042918441,
+   "geomean_interval": [
+    1.4907832713023712,
+    1.7386227759722868
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.555965937330773,
+   "worst_slowdown": 6.420543234885599,
+   "total_seconds": 39.64842352847094
+  }
+ },
+ "comparisons_with_free_knowledge": {
+  "planner (end to end)": {
+   "cases": 100,
+   "time_ratio_vs_planner": 1.0,
+   "interval": [
+    1.0,
+    1.0
+   ]
+  },
+  "always density matrix": {
+   "cases": 90,
+   "time_ratio_vs_planner": 1.3230087696256083,
+   "interval": [
+    1.030056348154132,
+    1.7395438610407752
+   ]
+  },
+  "always trajectories": {
+   "cases": 100,
+   "time_ratio_vs_planner": 1.2316004753000538,
+   "interval": [
+    0.9523003702724863,
+    1.6023549589136667
+   ]
+  },
+  "threshold (n <= 8)": {
+   "cases": 100,
+   "time_ratio_vs_planner": 0.8020515105776207,
+   "interval": [
+    0.6901112039691082,
+    0.9512649211303703
+   ]
+  },
+  "two thresholds (8, 15)": {
+   "cases": 100,
+   "time_ratio_vs_planner": 0.7463788812298745,
+   "interval": [
+    0.6528373277373313,
+    0.8681010769505696
+   ]
+  },
+  "Aer automatic": {
+   "cases": 100,
+   "time_ratio_vs_planner": 0.6908016800071236,
+   "interval": [
+    0.6183232944606749,
+    0.7757372516512053
+   ]
+  },
+  "planner (composed)": {
+   "cases": 100,
+   "time_ratio_vs_planner": 0.9307856379642457,
+   "interval": [
+    0.906085597134024,
+    0.9560624564160017
+   ]
+  },
+  "no pilot": {
+   "cases": 100,
+   "time_ratio_vs_planner": 1.9149178232127955,
+   "interval": [
+    1.5198790860030031,
+    2.4280866026768657
+   ]
+  },
+  "no entanglement features": {
+   "cases": 100,
+   "time_ratio_vs_planner": 1.0543403746041362,
+   "interval": [
+    0.9839277316536068,
+    1.144205262298772
+   ]
+  },
+  "fixed error split": {
+   "cases": 100,
+   "time_ratio_vs_planner": 0.9451695116805187,
+   "interval": [
+    0.9065985332846365,
+    0.9928040409846792
+   ]
+  }
+ },
+ "long_cases": 31,
+ "policies_long_cases": {
+  "planner (end to end)": {
+   "solved": 31,
+   "selection": 1.0,
+   "within_1.25x": 0.6451612903225806,
+   "within_2x": 0.9354838709677419,
+   "geomean_slowdown": 1.2423115119827868,
+   "geomean_interval": [
+    1.1229319379200453,
+    1.3857405567648726
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.1448253061913825,
+   "worst_slowdown": 3.7926412896491604,
+   "total_seconds": 30.466568746998746
+  },
+  "always density matrix": {
+   "solved": 21,
+   "selection": 0.0967741935483871,
+   "within_1.25x": 0.12903225806451613,
+   "within_2x": 0.16129032258064516,
+   "geomean_slowdown": 5.9210609468199555,
+   "geomean_interval": [
+    3.4847007438026947,
+    10.30323541701607
+   ],
+   "peak_memory_bytes": 4294967296,
+   "median_slowdown": 5.39720626626273,
+   "worst_slowdown": 92.77495581937372,
+   "total_seconds": 71.99196096899959
+  },
+  "always trajectories": {
+   "solved": 31,
+   "selection": 0.7741935483870968,
+   "within_1.25x": 0.5483870967741935,
+   "within_2x": 0.7741935483870968,
+   "geomean_slowdown": 1.8051202338222476,
+   "geomean_interval": [
+    1.3428315412676002,
+    2.5632508986323272
+   ],
+   "peak_memory_bytes": 8388608,
+   "median_slowdown": 1.15,
+   "worst_slowdown": 51.49578013493307,
+   "total_seconds": 91.6917501115911
+  },
+  "threshold (n <= 8)": {
+   "solved": 31,
+   "selection": 0.7741935483870968,
+   "within_1.25x": 0.5483870967741935,
+   "within_2x": 0.7741935483870968,
+   "geomean_slowdown": 1.8051202338222476,
+   "geomean_interval": [
+    1.338672325187834,
+    2.6083929233866066
+   ],
+   "peak_memory_bytes": 8388608,
+   "median_slowdown": 1.15,
+   "worst_slowdown": 51.49578013493307,
+   "total_seconds": 91.6917501115911
+  },
+  "two thresholds (8, 15)": {
+   "solved": 31,
+   "selection": 0.9032258064516129,
+   "within_1.25x": 0.6451612903225806,
+   "within_2x": 0.9032258064516129,
+   "geomean_slowdown": 1.4312731562708483,
+   "geomean_interval": [
+    1.1501741520299766,
+    1.9701116908015004
+   ],
+   "peak_memory_bytes": 1048576,
+   "median_slowdown": 1.058804933013641,
+   "worst_slowdown": 51.49578013493307,
+   "total_seconds": 37.56749317394878
+  },
+  "Aer automatic": {
+   "solved": 31,
+   "selection": 0.8387096774193549,
+   "within_1.25x": 0.6129032258064516,
+   "within_2x": 0.8387096774193549,
+   "geomean_slowdown": 1.4886339664433303,
+   "geomean_interval": [
+    1.2094386640857457,
+    1.9090852016637825
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.0587349397590362,
+   "worst_slowdown": 10.083617202854446,
+   "total_seconds": 81.57811234353726
+  },
+  "planner (composed)": {
+   "solved": 31,
+   "selection": 1.0,
+   "within_1.25x": 0.7096774193548387,
+   "within_2x": 0.967741935483871,
+   "geomean_slowdown": 1.1931145353737853,
+   "geomean_interval": [
+    1.1002937051717394,
+    1.3161687239572224
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.0601633554497112,
+   "worst_slowdown": 3.514318477090952,
+   "total_seconds": 27.418383419025652
+  },
+  "no pilot": {
+   "solved": 31,
+   "selection": 0.6774193548387096,
+   "within_1.25x": 0.12903225806451613,
+   "within_2x": 0.16129032258064516,
+   "geomean_slowdown": 7.257785435197661,
+   "geomean_interval": [
+    4.777106464988803,
+    11.055809601056207
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 6.505371720463042,
+   "worst_slowdown": 65.30985425656216,
+   "total_seconds": 237.07853298769203
+  },
+  "no entanglement features": {
+   "solved": 31,
+   "selection": 0.8709677419354839,
+   "within_1.25x": 0.6129032258064516,
+   "within_2x": 0.8387096774193549,
+   "geomean_slowdown": 1.51011692090529,
+   "geomean_interval": [
+    1.231541384306459,
+    1.9560826616309595
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.0757973474460967,
+   "worst_slowdown": 10.083617202854446,
+   "total_seconds": 81.56431899533008
+  },
+  "fixed error split": {
+   "solved": 31,
+   "selection": 1.0,
+   "within_1.25x": 0.6774193548387096,
+   "within_2x": 0.9032258064516129,
+   "geomean_slowdown": 1.2906127270900785,
+   "geomean_interval": [
+    1.1287393939276198,
+    1.5034693264348966
+   ],
+   "peak_memory_bytes": 268435456,
+   "median_slowdown": 1.0556436151063213,
+   "worst_slowdown": 4.564367477357768,
+   "total_seconds": 38.63627861403458
+  }
+ },
+ "comparisons_long_cases": {
+  "planner (end to end)": {
+   "cases": 31,
+   "time_ratio_vs_planner": 1.0,
+   "interval": [
+    1.0,
+    1.0
+   ]
+  },
+  "always density matrix": {
+   "cases": 21,
+   "time_ratio_vs_planner": 4.592672451790564,
+   "interval": [
+    2.7296837528088127,
+    8.14138193920036
+   ]
+  },
+  "always trajectories": {
+   "cases": 31,
+   "time_ratio_vs_planner": 1.4530334915283787,
+   "interval": [
+    1.0804130780645969,
+    2.1050423624913424
+   ]
+  },
+  "threshold (n <= 8)": {
+   "cases": 31,
+   "time_ratio_vs_planner": 1.4530334915283787,
+   "interval": [
+    1.0668230233807117,
+    2.031930045638409
+   ]
+  },
+  "two thresholds (8, 15)": {
+   "cases": 31,
+   "time_ratio_vs_planner": 1.1521048806723766,
+   "interval": [
+    0.9276885182188837,
+    1.5783746915704897
+   ]
+  },
+  "Aer automatic": {
+   "cases": 31,
+   "time_ratio_vs_planner": 1.1982775270812724,
+   "interval": [
+    0.9679494792901536,
+    1.508120662173009
+   ]
+  },
+  "planner (composed)": {
+   "cases": 31,
+   "time_ratio_vs_planner": 0.9603988402792141,
+   "interval": [
+    0.9062177428111665,
+    1.0207014112986894
+   ]
+  },
+  "no pilot": {
+   "cases": 31,
+   "time_ratio_vs_planner": 5.842162263806037,
+   "interval": [
+    3.7863140578982044,
+    8.975060454048482
+   ]
+  },
+  "no entanglement features": {
+   "cases": 31,
+   "time_ratio_vs_planner": 1.21557025459345,
+   "interval": [
+    0.9921327239017665,
+    1.5586316398568123
+   ]
+  },
+  "fixed error split": {
+   "cases": 31,
+   "time_ratio_vs_planner": 1.0388801155277074,
+   "interval": [
+    0.9340566354615577,
+    1.191529065101048
+   ]
+  }
+ },
+ "by_family": {
+  "ising": {
+   "cases": 20,
+   "right": 19,
+   "accurate": 20
+  },
+  "random_pairs": {
+   "cases": 20,
+   "right": 19,
+   "accurate": 20
+  },
+  "clifford": {
+   "cases": 20,
+   "right": 20,
+   "accurate": 20
+  },
+  "ghz": {
+   "cases": 20,
+   "right": 19,
+   "accurate": 20
+  },
+  "qft": {
+   "cases": 20,
+   "right": 19,
+   "accurate": 20
+  }
+ },
+ "mistakes": [
+  {
+   "case": "ising_024",
+   "n": 5,
+   "eps": 0.017141376838976135,
+   "chosen": "trajectories",
+   "fastest": "density_matrix",
+   "slowdown": 2.5598091408042167,
+   "slowdown_of_method": 1.342953954143725
+  },
+  {
+   "case": "random_pairs_002",
+   "n": 7,
+   "eps": 0.008188915039899618,
+   "chosen": "trajectories",
+   "fastest": "density_matrix",
+   "slowdown": 3.4076914913751537,
+   "slowdown_of_method": 1.0668788139362182
+  },
+  {
+   "case": "ghz_002",
+   "n": 6,
+   "eps": 0.04211827429906471,
+   "chosen": "trajectories",
+   "fastest": "density_matrix",
+   "slowdown": 3.404818784866412,
+   "slowdown_of_method": 1.490005076959699
+  },
+  {
+   "case": "qft_006",
+   "n": 8,
+   "eps": 0.08204962944366076,
+   "chosen": "trajectories",
+   "fastest": "density_matrix",
+   "slowdown": 1.1342756110847418,
+   "slowdown_of_method": 1.0139030934518813
+  }
+ ],
+ "inaccurate": [],
+ "peak_memory_bytes": 268435456
+}
